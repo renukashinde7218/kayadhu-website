@@ -1,0 +1,1551 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Founder | KAYADHU AMRUTTULY CHAHA</title>
+
+<style>
+
+/* ================= RESET ================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#fff;
+    color:#3d1d0b;
+    line-height:1.7;
+}
+
+a{
+    text-decoration:none;
+}
+
+
+/* ================= NAVBAR ================= */
+
+.navbar{
+    position:sticky;
+    top:0;
+    left:0;
+    width:100%;
+    height:88px;
+
+    background:rgba(255,255,255,.98);
+
+    box-shadow:0 3px 20px rgba(0,0,0,.10);
+
+    z-index:1000;
+}
+
+.nav-inner{
+    max-width:1250px;
+    height:88px;
+
+    margin:auto;
+    padding:0 25px;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.logo{
+    width:155px;
+    height:75px;
+    object-fit:contain;
+}
+
+.nav-links{
+    display:flex;
+    align-items:center;
+    gap:28px;
+}
+
+.nav-links a{
+    color:#4a230d;
+    font-size:15px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:#c45b20;
+}
+
+.nav-links a.active{
+    color:#bd5422;
+}
+
+.franchise-nav{
+    background:#8c2f0c;
+    color:white !important;
+
+    padding:12px 20px;
+
+    border-radius:4px;
+}
+
+.franchise-nav:hover{
+    background:#c66c13;
+}
+
+.menu-toggle{
+    display:none;
+    font-size:30px;
+    cursor:pointer;
+    color:#7c300c;
+}
+
+
+/* ================= PAGE HERO ================= */
+
+.page-hero{
+    position:relative;
+
+    padding:80px 20px 70px;
+
+    text-align:center;
+
+    background:
+    linear-gradient(
+        135deg,
+        #fffaf5 0%,
+        #f8eee5 50%,
+        #fff 100%
+    );
+
+    overflow:hidden;
+}
+
+.page-hero::before{
+    content:"";
+
+    position:absolute;
+
+    width:260px;
+    height:260px;
+
+    border-radius:50%;
+
+    background:rgba(198,108,19,.07);
+
+    left:-100px;
+    top:-120px;
+}
+
+.page-hero::after{
+    content:"";
+
+    position:absolute;
+
+    width:260px;
+    height:260px;
+
+    border-radius:50%;
+
+    background:rgba(124,48,12,.05);
+
+    right:-110px;
+    bottom:-130px;
+}
+
+.hero-small{
+    position:relative;
+    z-index:2;
+
+    color:#bd5422;
+
+    font-size:13px;
+
+    font-weight:bold;
+
+    letter-spacing:4px;
+
+    text-transform:uppercase;
+
+    margin-bottom:12px;
+}
+
+.page-hero h1{
+    position:relative;
+    z-index:2;
+
+    color:#9c3418;
+
+    font-size:56px;
+
+    line-height:1.15;
+
+    margin-bottom:15px;
+}
+
+.page-hero h1 span{
+    color:#c66c13;
+}
+
+.page-hero p{
+    position:relative;
+    z-index:2;
+
+    max-width:760px;
+
+    margin:auto;
+
+    color:#666;
+
+    font-size:17px;
+}
+
+
+/* ================= MAIN ================= */
+
+.founder-page{
+    padding:85px 6%;
+}
+
+.founder-container{
+    max-width:1180px;
+    margin:auto;
+}
+
+
+/* ================= FOUNDER IMAGE ================= */
+
+.founder-photo{
+    width:100%;
+
+    display:flex;
+
+    justify-content:center;
+
+    margin-bottom:65px;
+}
+
+.founder-photo img{
+    width:100%;
+
+    max-width:720px;
+
+    height:auto;
+
+    display:block;
+
+    object-fit:contain;
+
+    border-radius:10px;
+
+    box-shadow:
+    0 18px 50px rgba(65,30,10,.18);
+}
+
+
+/* ================= INTRO ================= */
+
+.founder-intro{
+    max-width:950px;
+
+    margin:auto;
+
+    text-align:center;
+
+    margin-bottom:55px;
+}
+
+.intro-line{
+    width:65px;
+    height:3px;
+
+    background:#c66c13;
+
+    margin:0 auto 18px;
+}
+
+.founder-intro h2{
+    color:#9c3418;
+
+    font-size:42px;
+
+    line-height:1.2;
+
+    margin-bottom:8px;
+}
+
+.founder-intro h3{
+    color:#555;
+
+    font-size:20px;
+
+    font-weight:500;
+}
+
+
+/* ================= STORY ================= */
+
+.story{
+    max-width:950px;
+
+    margin:auto;
+}
+
+.story-block{
+    margin-bottom:45px;
+}
+
+.story-block h2{
+    color:#9c3418;
+
+    font-size:29px;
+
+    margin-bottom:14px;
+
+    position:relative;
+
+    padding-left:18px;
+}
+
+.story-block h2::before{
+    content:"";
+
+    position:absolute;
+
+    left:0;
+    top:9px;
+
+    width:5px;
+    height:28px;
+
+    background:#c66c13;
+
+    border-radius:5px;
+}
+
+.story-block p{
+    color:#626262;
+
+    font-size:16px;
+
+    line-height:1.9;
+
+    margin-bottom:15px;
+}
+
+
+/* ================= MARATHI / HINDI QUOTE ================= */
+
+.quote-box{
+    margin:55px 0;
+
+    padding:38px 42px;
+
+    background:
+    linear-gradient(
+        135deg,
+        #fff7ee,
+        #ffffff
+    );
+
+    border-left:5px solid #c66c13;
+
+    border-radius:7px;
+
+    box-shadow:
+    0 10px 30px rgba(70,35,15,.08);
+}
+
+.quote-box .english{
+    color:#63331c;
+
+    font-size:19px;
+
+    font-weight:600;
+
+    font-style:italic;
+
+    margin-bottom:15px;
+}
+
+.quote-box .marathi{
+    color:#754b37;
+
+    font-size:17px;
+
+    margin-bottom:10px;
+}
+
+.quote-box .hindi{
+    color:#754b37;
+
+    font-size:17px;
+
+    margin:0;
+}
+
+
+/* ================= JOURNEY ================= */
+
+.journey-title{
+    text-align:center;
+
+    margin:70px 0 35px;
+}
+
+.journey-title small{
+    color:#c66c13;
+
+    font-size:12px;
+
+    font-weight:bold;
+
+    letter-spacing:3px;
+
+    text-transform:uppercase;
+}
+
+.journey-title h2{
+    color:#9c3418;
+
+    font-size:38px;
+
+    margin-top:7px;
+}
+
+.journey-title p{
+    color:#777;
+
+    margin-top:6px;
+}
+
+
+.journey-grid{
+    display:grid;
+
+    grid-template-columns:
+    repeat(3,1fr);
+
+    gap:24px;
+}
+
+.journey-card{
+    background:white;
+
+    border:1px solid #eadfd5;
+
+    border-radius:10px;
+
+    padding:30px 25px;
+
+    box-shadow:
+    0 8px 25px rgba(70,35,15,.07);
+
+    transition:.35s;
+}
+
+.journey-card:hover{
+    transform:translateY(-8px);
+
+    box-shadow:
+    0 17px 38px rgba(70,35,15,.14);
+}
+
+.card-number{
+    color:#c66c13;
+
+    font-size:11px;
+
+    font-weight:bold;
+
+    letter-spacing:2px;
+
+    margin-bottom:10px;
+}
+
+.journey-card h3{
+    color:#4a230d;
+
+    font-size:21px;
+
+    margin-bottom:10px;
+}
+
+.journey-card p{
+    color:#696969;
+
+    font-size:14px;
+
+    line-height:1.8;
+}
+
+
+/* ================= VISION ================= */
+
+.vision-box{
+    margin-top:65px;
+
+    padding:55px 45px;
+
+    background:
+    linear-gradient(
+        135deg,
+        #7c300c,
+        #9b4017
+    );
+
+    color:white;
+
+    text-align:center;
+
+    border-radius:10px;
+
+    box-shadow:
+    0 15px 45px rgba(70,30,10,.20);
+}
+
+.vision-box small{
+    color:#f0bd65;
+
+    font-size:12px;
+
+    font-weight:bold;
+
+    letter-spacing:3px;
+
+    text-transform:uppercase;
+}
+
+.vision-box h2{
+    color:white;
+
+    font-size:36px;
+
+    margin:10px 0 15px;
+}
+
+.vision-box p{
+    max-width:820px;
+
+    margin:auto;
+
+    color:#f8e9dc;
+
+    font-size:16px;
+
+    line-height:1.9;
+}
+
+
+/* ================= FINAL MESSAGE ================= */
+
+.final-message{
+    text-align:center;
+
+    max-width:800px;
+
+    margin:65px auto 0;
+}
+
+.final-message h2{
+    color:#9c3418;
+
+    font-size:32px;
+
+    margin-bottom:12px;
+}
+
+.final-message p{
+    color:#666;
+
+    font-size:16px;
+
+    line-height:1.8;
+}
+
+
+/* ================= BACK BUTTON ================= */
+
+.back-home{
+    text-align:center;
+
+    margin-top:45px;
+}
+
+.back-home a{
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    padding:14px 28px;
+
+    background:#c66c13;
+
+    color:white;
+
+    border-radius:4px;
+
+    font-size:14px;
+
+    font-weight:bold;
+
+    transition:.3s;
+}
+
+.back-home a:hover{
+    background:#8c2f0c;
+
+    transform:translateY(-3px);
+}
+
+
+/* ================= FOOTER ================= */
+
+footer{
+    margin-top:70px;
+
+    background:#1b120d;
+
+    color:white;
+
+    text-align:center;
+
+    padding:30px 15px;
+}
+
+footer p{
+    margin:5px;
+
+    color:#ddd;
+
+    font-size:14px;
+}
+
+
+/* ================= WHATSAPP ================= */
+
+.whatsapp{
+    position:fixed;
+
+    right:20px;
+    bottom:20px;
+
+    width:58px;
+    height:58px;
+
+    border-radius:50%;
+
+    background:#25d366;
+
+    color:white;
+
+    display:flex;
+
+    align-items:center;
+    justify-content:center;
+
+    font-size:25px;
+
+    z-index:999;
+
+    box-shadow:
+    0 5px 18px rgba(0,0,0,.25);
+
+    transition:.3s;
+}
+
+.whatsapp:hover{
+    transform:scale(1.08);
+}
+
+
+/* ================= TABLET ================= */
+
+@media(max-width:950px){
+
+    .nav-links{
+        gap:17px;
+    }
+
+    .nav-links a{
+        font-size:13px;
+    }
+
+    .page-hero h1{
+        font-size:46px;
+    }
+
+    .journey-grid{
+        grid-template-columns:1fr;
+    }
+
+}
+
+
+/* ================= MOBILE ================= */
+
+@media(max-width:650px){
+
+    .navbar{
+        height:80px;
+    }
+
+    .nav-inner{
+        height:80px;
+        padding:0 15px;
+    }
+
+    .logo{
+        width:140px;
+        height:70px;
+    }
+
+    .menu-toggle{
+        display:block;
+    }
+
+    .nav-links{
+        display:none;
+
+        position:absolute;
+
+        top:80px;
+        left:0;
+
+        width:100%;
+
+        background:white;
+
+        flex-direction:column;
+
+        padding:22px;
+
+        gap:18px;
+
+        box-shadow:
+        0 10px 20px rgba(0,0,0,.12);
+    }
+
+    .nav-links.active{
+        display:flex;
+    }
+
+    .nav-links a{
+        font-size:15px;
+    }
+
+
+    .page-hero{
+        padding:60px 18px 50px;
+    }
+
+    .page-hero h1{
+        font-size:37px;
+    }
+
+    .page-hero p{
+        font-size:15px;
+    }
+
+
+    .founder-page{
+        padding:55px 18px;
+    }
+
+
+    .founder-photo{
+        margin-bottom:42px;
+    }
+
+    .founder-photo img{
+        width:100%;
+        border-radius:7px;
+    }
+
+
+    .founder-intro h2{
+        font-size:31px;
+    }
+
+    .founder-intro h3{
+        font-size:17px;
+    }
+
+
+    .story-block h2{
+        font-size:23px;
+    }
+
+    .story-block p{
+        font-size:15px;
+
+        line-height:1.85;
+    }
+
+
+    .quote-box{
+        padding:28px 22px;
+    }
+
+    .quote-box .english{
+        font-size:17px;
+    }
+
+    .quote-box .marathi,
+    .quote-box .hindi{
+        font-size:15px;
+    }
+
+
+    .journey-title h2{
+        font-size:30px;
+    }
+
+
+    .vision-box{
+        padding:40px 22px;
+    }
+
+    .vision-box h2{
+        font-size:29px;
+    }
+
+    .vision-box p{
+        font-size:15px;
+    }
+
+
+    .final-message h2{
+        font-size:27px;
+    }
+
+}
+
+
+/* ================= SMALL MOBILE ================= */
+
+@media(max-width:400px){
+
+    .page-hero h1{
+        font-size:32px;
+    }
+
+    .founder-page{
+        padding-left:15px;
+        padding-right:15px;
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     NAVBAR
+===================================================== -->
+
+<header class="navbar">
+
+<div class="nav-inner">
+
+
+<a href="index.html">
+
+<img
+src="lobo.jpeg"
+class="logo"
+alt="KAYADHU AMRUTTULY CHAHA">
+
+</a>
+
+
+<div
+class="menu-toggle"
+onclick="toggleMenu()">
+
+☰
+
+</div>
+
+
+<nav
+class="nav-links"
+id="navLinks">
+
+<a href="index.html">
+Home
+</a>
+
+<a
+href="founder.html"
+class="active">
+
+Founder
+
+</a>
+
+<a href="index.html#about">
+About
+</a>
+
+<a href="index.html#products">
+Products
+</a>
+
+<a href="index.html#gallery">
+Gallery
+</a>
+
+<a
+href="index.html#franchise"
+class="franchise-nav">
+
+Franchise Enquiry
+
+</a>
+
+</nav>
+
+</div>
+
+</header>
+
+
+
+<!-- =====================================================
+     FOUNDER PAGE HERO
+===================================================== -->
+
+<section class="page-hero">
+
+<div class="hero-small">
+
+The Vision Behind KAYADHU
+
+</div>
+
+
+<h1>
+
+Meet the Founder of
+<span>KAYADHU</span>
+
+</h1>
+
+
+<p>
+
+A journey of dreams, hard work, learning
+and determination — from an idea to
+the vision of building KAYADHU.
+
+</p>
+
+</section>
+
+
+
+<!-- =====================================================
+     FOUNDER CONTENT
+===================================================== -->
+
+<main class="founder-page">
+
+<div class="founder-container">
+
+
+<!-- ================= FOUNDER IMAGE ================= -->
+
+<div class="founder-photo">
+
+<img
+src="founder2 image.jpeg"
+alt="Maharudra Gaykwad - Founder of KAYADHU">
+
+</div>
+
+
+
+<!-- ================= INTRO ================= -->
+
+<div class="founder-intro">
+
+<div class="intro-line"></div>
+
+<h2>
+Maharudra Gaykwad
+</h2>
+
+<h3>
+Founder – KAYADHU ORGANIC FOODS AND AGRO PRIVATE LIMITED
+</h3>
+
+</div>
+
+
+
+<div class="story">
+
+
+<!-- ================= STORY 01 ================= -->
+
+<div class="story-block">
+
+<h2>
+The Man Behind the Vision
+</h2>
+
+
+<p>
+
+Every successful journey begins with a
+dream, but turning that dream into reality
+requires patience, courage and continuous
+effort. The journey of <strong>Maharudra
+Gaykwad</strong>, the founder of KAYADHU
+AMRUTTULY CHAHA, reflects this very spirit.
+
+</p>
+
+
+<p>
+
+KAYADHU is not just a name or a business
+idea. It represents a vision of bringing
+authentic Indian taste, quality and
+tradition together in a way that people
+can experience in their everyday lives.
+
+</p>
+
+
+<p>
+
+For the founder, the journey has always
+been about learning, improving and moving
+forward. <strong>हार मानना नहीं, सीखते रहना
+और आगे बढ़ते रहना</strong> — this mindset
+became an important part of the journey.
+
+</p>
+
+</div>
+
+
+
+<!-- ================= STORY 02 ================= -->
+
+<div class="story-block">
+
+<h2>
+A Journey of Hard Work
+</h2>
+
+
+<p>
+
+Building something meaningful takes time.
+There are moments of success, but there
+are also challenges, uncertainty and
+difficult decisions.
+
+</p>
+
+
+<p>
+
+Every challenge brought a new lesson.
+Every experience helped develop a better
+understanding of customers, products,
+quality and business.
+
+</p>
+
+
+<p>
+
+यही संघर्ष धीरे-धीरे एक vision में बदलता
+गया — एक ऐसा brand बनाने का vision जो
+taste, quality और trust के लिए जाना जाए.
+
+</p>
+
+</div>
+
+
+
+<!-- ================= QUOTE ================= -->
+
+<div class="quote-box">
+
+<p class="english">
+
+“Dream big, start small, work consistently
+and never stop learning.”
+
+</p>
+
+
+<p class="marathi">
+
+<strong>
+“स्वप्न मोठं असावं, सुरुवात छोटी असली
+तरी चालेल; पण मेहनत आणि विश्वास कधीही
+कमी होता कामा नये.”
+</strong>
+
+</p>
+
+
+<p class="hindi">
+
+<strong>
+“सपना बड़ा रखिए, मेहनत लगातार करते
+रहिए और हर अनुभव से सीखते रहिए.”
+</strong>
+
+</p>
+
+</div>
+
+
+
+<!-- ================= STORY 03 ================= -->
+
+<div class="story-block">
+
+<h2>
+The Beginning of KAYADHU
+</h2>
+
+
+<p>
+
+With the vision of bringing authentic
+flavours closer to people, the idea of
+KAYADHU AMRUTTULY CHAHA began to take
+shape.
+
+</p>
+
+
+<p>
+
+The aim was simple yet meaningful —
+to create products that deliver a rich
+and authentic taste while maintaining
+quality and consistency.
+
+</p>
+
+
+<p>
+
+KAYADHU focuses on the flavours that are
+deeply connected with Indian food culture.
+From <strong>Tea Masala</strong> to
+<strong>Home Masale</strong>, every product
+is part of the larger vision of bringing
+traditional taste into modern everyday
+life.
+
+</p>
+
+</div>
+
+
+
+<!-- ================= STORY 04 ================= -->
+
+<div class="story-block">
+
+<h2>
+More Than Just a Tea Brand
+</h2>
+
+
+<p>
+
+KAYADHU AMRUTTULY CHAHA is built around
+the idea that a cup of tea is more than
+just a beverage. It can be a moment of
+connection, conversation and happiness.
+
+</p>
+
+
+<p>
+
+The brand aims to create an experience
+where traditional Indian flavours meet
+quality, consistency and a modern
+approach.
+
+</p>
+
+
+<p>
+
+<strong>
+एक कप चाय, एक अच्छी बातचीत और एक
+खूबसूरत याद — यही तो है चाय की खासियत.
+</strong>
+
+</p>
+
+</div>
+
+
+
+<!-- ================= STORY 05 ================= -->
+
+<div class="story-block">
+
+<h2>
+Building Trust Through Quality
+</h2>
+
+
+<p>
+
+For KAYADHU, quality is one of the most
+important foundations. The focus is on
+carefully selected ingredients, authentic
+flavour and consistent product experience.
+
+</p>
+
+
+<p>
+
+The founder believes that a brand grows
+when customers trust it. Therefore,
+customer satisfaction, product quality
+and consistency remain important parts
+of the KAYADHU journey.
+
+</p>
+
+
+<p>
+
+<strong>
+“Quality first, customer trust always.”
+</strong>
+
+</p>
+
+</div>
+
+
+
+<!-- ================= JOURNEY ================= -->
+
+<div class="journey-title">
+
+<small>
+The KAYADHU Philosophy
+</small>
+
+<h2>
+Values That Guide The Journey
+</h2>
+
+<p>
+Three simple values behind the vision.
+</p>
+
+</div>
+
+
+<div class="journey-grid">
+
+
+<div class="journey-card">
+
+<div class="card-number">
+01 — QUALITY
+</div>
+
+<h3>
+Quality First
+</h3>
+
+<p>
+
+Good quality creates customer trust.
+KAYADHU focuses on maintaining quality
+and consistency in every product.
+
+</p>
+
+</div>
+
+
+
+<div class="journey-card">
+
+<div class="card-number">
+02 — AUTHENTIC TASTE
+</div>
+
+<h3>
+Authentic Flavours
+</h3>
+
+<p>
+
+Traditional Indian flavours are at the
+heart of KAYADHU. The aim is to bring
+that familiar taste to every customer.
+
+</p>
+
+</div>
+
+
+
+<div class="journey-card">
+
+<div class="card-number">
+03 — GROWTH
+</div>
+
+<h3>
+Growing Together
+</h3>
+
+<p>
+
+The vision is to grow together with
+customers, franchise partners and the
+people connected with the brand.
+
+</p>
+
+</div>
+
+
+</div>
+
+
+
+<!-- ================= FUTURE ================= -->
+
+<div class="story-block" style="margin-top:65px;">
+
+<h2>
+Vision for the Future
+</h2>
+
+
+<p>
+
+The journey of KAYADHU is still growing.
+The vision is to reach more people,
+develop a strong product range and
+build a trusted brand with a strong
+presence.
+
+</p>
+
+
+<p>
+
+Through the franchise opportunity,
+KAYADHU aims to create a network where
+partners can grow with the brand while
+maintaining the values of quality,
+taste and customer satisfaction.
+
+</p>
+
+
+<p>
+
+<strong>
+The dream is not only to build a business,
+but to build a brand that people remember,
+trust and proudly choose.
+</strong>
+
+</p>
+
+</div>
+
+
+
+<!-- ================= VISION BOX ================= -->
+
+<div class="vision-box">
+
+<small>
+Founder’s Vision
+</small>
+
+
+<h2>
+Growing Together With KAYADHU
+</h2>
+
+
+<p>
+
+KAYADHU is a journey of passion,
+hard work and continuous learning.
+With a strong belief in authentic taste,
+quality and customer trust, the vision
+is to take KAYADHU to more homes, more
+cities and more people.
+
+<br><br>
+
+<strong>
+“आजची मेहनत ही उद्याच्या मोठ्या
+स्वप्नाची सुरुवात आहे.”
+</strong>
+
+</p>
+
+</div>
+
+
+
+<!-- ================= FINAL MESSAGE ================= -->
+
+<div class="final-message">
+
+<h2>
+A Journey That Continues...
+</h2>
+
+
+<p>
+
+The story of KAYADHU is still being
+written. Every customer, every partner
+and every new experience becomes a part
+of this journey.
+
+</p>
+
+
+<p>
+
+<strong>
+Thank you for being a part of the
+KAYADHU family.
+
+</strong>
+
+</p>
+
+</div>
+
+
+
+<!-- ================= BACK BUTTON ================= -->
+
+<div class="back-home">
+
+<a href="index.html">
+
+← Back to KAYADHU Website
+
+</a>
+
+</div>
+
+
+</div>
+
+</main>
+
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer>
+
+<p>
+© 2026 KAYADHU AMRUTTULY CHAHA
+</p>
+
+<p>
+Authentic Taste • Quality • Tradition
+</p>
+
+</footer>
+
+
+
+<!-- =====================================================
+     WHATSAPP
+===================================================== -->
+
+<a
+href="https://wa.me/918010515193"
+target="_blank"
+class="whatsapp">
+
+☎
+
+</a>
+
+
+
+<!-- =====================================================
+     JAVASCRIPT
+===================================================== -->
+
+<script>
+
+function toggleMenu(){
+
+    document
+    .getElementById("navLinks")
+    .classList
+    .toggle("active");
+
+}
+
+
+document
+.querySelectorAll(".nav-links a")
+.forEach(function(link){
+
+    link.addEventListener(
+        "click",
+        function(){
+
+            document
+            .getElementById("navLinks")
+            .classList
+            .remove("active");
+
+        }
+    );
+
+});
+
+</script>
+
+
+</body>
+
+</html>
